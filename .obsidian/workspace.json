@@ -1,0 +1,555 @@
+{
+  "main": {
+    "id": "4e7608be1da52614",
+    "type": "split",
+    "children": [
+      {
+        "id": "5c5f69afbda7b4e1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8a9fffdecc4a192d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Mages/Wave 4/Gygar.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Gygar"
+            }
+          },
+          {
+            "id": "386f25012686a4a7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Mages/Wave 4/Gygar.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Gygar"
+            }
+          },
+          {
+            "id": "e675ccc0ceb08691",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Mages/Wave 4/Talix.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Talix"
+            }
+          },
+          {
+            "id": "8a577744867f2c83",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Mages/Wave 4/Talix.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Talix"
+            }
+          },
+          {
+            "id": "542abb2ac32345ce",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Nameless/Nemesis/Wave 4/Ageless Walker.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Ageless Walker"
+            }
+          },
+          {
+            "id": "528da9ee64e728e5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Nameless/Nemesis/Wave 4/Necroswarm.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Necroswarm"
+            }
+          },
+          {
+            "id": "99f095bee11d1716",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Locations/Southpost.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Southpost"
+            }
+          },
+          {
+            "id": "d4e424e1f33e0383",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Mages/Wave 4/Lexive.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Lexive"
+            }
+          },
+          {
+            "id": "6ccf2423f7067104",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Mages/Wave 4/Qu.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Qu"
+            }
+          },
+          {
+            "id": "32d9e304315915b4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Mages/Wave 4/Sahala.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Sahala"
+            }
+          },
+          {
+            "id": "55f9c4478d31f145",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Worldbuilding/Relics.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Relics"
+            }
+          },
+          {
+            "id": "dfbec93c014dcb78",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Content/Wave 4/Shattered Dreams.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Shattered Dreams"
+            }
+          },
+          {
+            "id": "02c3ab8afdbfcdb7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Content/Wave 2/The Outer Dark.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "The Outer Dark"
+            }
+          },
+          {
+            "id": "3576f2d548c8e1e9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Content/Wave 1/The Depths.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "The Depths"
+            }
+          },
+          {
+            "id": "ffcce00d02ce0f4c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Mages/Wave 1/Kadir.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Kadir"
+            }
+          },
+          {
+            "id": "284f12de27c6c7c7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Questions.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Questions"
+            }
+          },
+          {
+            "id": "6f1a031b53da11e1",
+            "type": "leaf",
+            "state": {
+              "type": "3d_graph_view",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Plugin no longer active"
+            }
+          },
+          {
+            "id": "4e343aa67d75e1ac",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Nameless/Nemesis/Wave 4/Arachnos.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Arachnos"
+            }
+          },
+          {
+            "id": "6e9312113d40dcad",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Mages/Wave 1/Kadir.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Kadir"
+            }
+          },
+          {
+            "id": "558ac8097cf2ba7a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Mages/Wave 1/Nym.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Nym"
+            }
+          },
+          {
+            "id": "6c906ca9794222fe",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Mages/Wave 1/Z'hana.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Z'hana"
+            }
+          },
+          {
+            "id": "fb612d5ec5fa12f2",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
+            "id": "d78f13310c0bff43",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Content/Wave 4/Shattered Dreams.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Shattered Dreams"
+            }
+          }
+        ],
+        "currentTab": 15
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "99b57ec530737f3a",
+    "type": "split",
+    "children": [
+      {
+        "id": "f1fa8a8402c9e290",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7bfbb659f65a1e29",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "9033171eaa0da006",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "a95446575eace5e9",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "dd6550642f665560",
+    "type": "split",
+    "children": [
+      {
+        "id": "f566c7c058f93f05",
+        "type": "tabs",
+        "dimension": 39.583333333333336,
+        "children": [
+          {
+            "id": "9e8300e65d4c8475",
+            "type": "leaf",
+            "state": {
+              "type": "localgraph",
+              "state": {
+                "file": "Questions.md",
+                "options": {
+                  "collapse-filter": false,
+                  "search": "",
+                  "localJumps": 1,
+                  "localBacklinks": false,
+                  "localForelinks": true,
+                  "localInterlinks": true,
+                  "showTags": false,
+                  "showAttachments": false,
+                  "hideUnresolved": false,
+                  "collapse-color-groups": true,
+                  "colorGroups": [],
+                  "collapse-display": true,
+                  "showArrow": false,
+                  "textFadeMultiplier": 0,
+                  "nodeSizeMultiplier": 1,
+                  "lineSizeMultiplier": 1,
+                  "collapse-forces": true,
+                  "centerStrength": 0.518713248970312,
+                  "repelStrength": 10,
+                  "linkStrength": 1,
+                  "linkDistance": 250,
+                  "scale": 0.49911274686280793,
+                  "close": true
+                }
+              },
+              "icon": "lucide-git-fork",
+              "title": "Graph of Questions"
+            }
+          }
+        ]
+      },
+      {
+        "id": "188f81f57295dd39",
+        "type": "tabs",
+        "dimension": 60.41666666666667,
+        "children": [
+          {
+            "id": "68bda0f965611fb4",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Questions.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Questions"
+            }
+          },
+          {
+            "id": "3fff2dd1e0fe0289",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Mages/Wave 4/Sahala.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Sahala"
+            }
+          },
+          {
+            "id": "5b4275bce3e0951f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "531aa45d75831776",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Gravehold.md"
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Gravehold"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "random-note:Open random note": false
+    }
+  },
+  "active": "7bfbb659f65a1e29",
+  "lastOpenFiles": [
+    "WIP.md",
+    "todo.md",
+    "Untitled.md",
+    "Nameless/Nemesis/Wave 3/Deathmind.md",
+    "Nameless/Nemesis/Wave 2/Maiden of Thorns.md",
+    "Mages/Wave 4/Gygar.md",
+    "2025-06-16.md",
+    "Locations/Craghollows.md",
+    "Mages/Wave 1/Phaedraxa.md",
+    "Nameless/Nemesis/Wave 2/Knight of Shackles.md",
+    "Mages/Wave 1/Z'hana.md",
+    "Content/Wave 2/The Outer Dark.md",
+    "Mages/Wave 4/Lost.md",
+    "Nameless/Nemesis/Wave 1/Horde-Crone.md",
+    "Mages/Wave 2/Ohat and Ulgimor.md",
+    "Content/Wave 1/The Nameless.md",
+    "Mages/Wave 1/Lash.md",
+    "Nameless/Nemesis/Wave 1/Rageborne.md",
+    "Mages/Wave 1/Ghan.md",
+    "Locations/Crypts.md",
+    "Locations/The Depths (location).md",
+    "Locations/Southern Outpost.md",
+    "Mages/Kavoc.md",
+    "Nameless/Nemesis/Wave 4/Fenrix.md",
+    "Nameless/Nemesis/Wave 4/Arachnos.md",
+    "Nameless/Nemesis/Wave 3/Maelstrom.md",
+    "Worldbuilding",
+    "Untitled.canvas",
+    "Nameless/Nemesis/Wave 4",
+    "Nameless/Nemesis/Wave 3",
+    "Content/Wave 4",
+    "Mages/Wave 4",
+    "Mages/Wave 3",
+    "Content/Wave 3",
+    "Nameless/Nemesis/Wave 2",
+    "Nameless/Nemesis/Wave 1",
+    "Mages/Wave 2",
+    "Pasted image 20241224173202.png"
+  ]
+}

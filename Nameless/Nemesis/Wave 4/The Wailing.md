@@ -1,0 +1,5 @@
+#nemesis
+The Wailing is a nemesis from [[Shattered Dreams]].
+
+__Shattered Dreams mat lore:__
+"_If you travel far enough into the [[Forest]], you can still find evidence of our battles with a [[Nameless]] known as [[Blight Lord]] from before we ever retreated underground. Ancient humans are scattered throughout the trees, preserved perfectly in green jade, their faces tragic masks of agony and fear. Our ancient cities have long since crumbled to dust, but this horrid Nameless has given us a link to [[The World That Was]]. These frozen figures are a monument to our past failure, to our inability to protect ourselves, and to the eventuality that everything we ever build is destined to crumble. [[Gravehold]] is gone. History repeats itself. Recently, scouts have reported trees encased in pure blue onyx, the stone blackened with veins of darkness. Those who hear the dreadful screams of The Wailing are infected with its onyx. It incubates in their veins, bursts through their skin, and spreads like a plague. The victims' movements freeze up, slower and slower, until they finally cease forever, preserved and trapped._" ― [[Sahala]]

@@ -1,0 +1,51 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": false,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "tag:#mage  ",
+      "color": {
+        "a": 1,
+        "rgb": 210
+      }
+    },
+    {
+      "query": "tag:#nemesis  ",
+      "color": {
+        "a": 1,
+        "rgb": 13762560
+      }
+    },
+    {
+      "query": "tag:#set  ",
+      "color": {
+        "a": 1,
+        "rgb": 53760
+      }
+    },
+    {
+      "query": "tag:#location  ",
+      "color": {
+        "a": 1,
+        "rgb": 14876426
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": false,
+  "centerStrength": 0.541580041580042,
+  "repelStrength": 15.6548856548857,
+  "linkStrength": 1,
+  "linkDistance": 30,
+  "scale": 0.2908868014296712,
+  "close": true
+}
